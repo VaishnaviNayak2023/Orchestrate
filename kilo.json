@@ -1,0 +1,15 @@
+{
+  "$schema": "https://app.kilo.ai/config.json",
+  "mcp": {
+    "hackerrank-orchestrate-mcp": {
+      "type": "remote",
+      "url": "https://www.hackerrank.com/community/orchestrate/mcp",
+      "enabled": true,
+      "oauth": {},
+      "timeout": 15000
+    }
+  },
+  "permission": {
+    "hackerrank-orchestrate-mcp_*": "ask"
+  }
+}

@@ -1,0 +1,20 @@
+# Core dependencies
+pydantic>=2.0.0
+httpx>=0.27.0
+pillow>=10.0.0
+python-dotenv>=1.0.0
+
+# Local media inspection (quota-free OCR + palette/layout analysis).
+# If these are absent the agent still runs; media analysis is simply skipped.
+rapidocr-onnxruntime>=1.2.0
+opencv-python>=4.8.0
+wordninja>=2.1.0
+
+# Optional provider SDKs (httpx REST fallback works for Gemini, Groq, Anthropic, and OpenAI)
+groq>=0.4.0
+# anthropic>=0.18.0
+# openai>=1.0.0
+
+# Optional local captioning (off by default; set LOCAL_CAPTION=1 to use; large download)
+# transformers>=4.40
+# torch>=2.0

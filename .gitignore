@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Local secrets and caches
+code/.env
+code/.cache/
+
+# Generated submission artifacts and staged traces
+log.txt
+output.csv
+sample_agent_output.csv
+code.zip
+chat_transcript.zip
+agent-trace.zip
+code/evaluation/agent_traces.jsonl
